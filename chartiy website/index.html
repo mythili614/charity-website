@@ -1,0 +1,698 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>HopeHands Foundation</title>
+
+<!-- Inter Font -->
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+
+<style>
+*{
+  margin:0;
+  padding:0;
+  box-sizing:border-box;
+  font-family:'Inter',sans-serif;
+}
+
+:root{
+  --primary:#1F3D8A;
+}
+
+/* NAVBAR */
+.navbar{
+  display:flex;
+  justify-content:space-between;
+  align-items:center;
+  padding:15px 40px;
+  box-shadow:0 2px 8px rgba(0,0,0,0.1);
+}
+
+.logo{
+  display:flex;
+  align-items:center;
+  gap:10px;
+  font-weight:600;
+}
+
+.logo-icon{
+  width:36px;
+  height:36px;
+  background:var(--primary);
+  color:#fff;
+  display:flex;
+  align-items:center;
+  justify-content:center;
+  border-radius:6px;
+  font-weight:700;
+}
+
+.navbar nav a{
+  margin-right:20px;
+  text-decoration:none;
+  color:#333;
+  font-weight:500;
+}
+
+.btn{
+  background:var(--primary);
+  color:#fff;
+  border:none;
+  padding:10px 18px;
+  border-radius:6px;
+  cursor:pointer;
+}
+
+/* HERO SECTION */
+.hero{
+  position:relative;
+  height:90vh;
+  background:linear-gradient(
+    rgba(0,0,0,0.35),
+    rgba(0,0,0,0.35)
+  ),
+  url("Depth 6, Frame 5.jpg")
+  center/cover no-repeat;
+  display:flex;
+  align-items:center;
+  padding-left:80px;
+  color:#fff;
+}
+
+.hero-content{
+  max-width:600px;
+}
+
+.hero-content h1{
+  font-size:48px;
+  font-weight:700;
+  margin-bottom:20px;
+}
+
+.hero-content p{
+  font-size:18px;
+  line-height:1.6;
+  margin-bottom:30px;
+  color:#f1f1f1;
+}
+
+.hero-buttons{
+  display:flex;
+  gap:15px;
+}
+
+.hero-donate{
+  background:#1F3D8A;
+  padding:14px 28px;
+  font-size:16px;
+}
+
+.hero-volunteer{
+  background:#fff;
+  color:#000;
+  padding:14px 28px;
+  font-size:16px;
+  border-radius:8px;
+}
+
+
+/* DONATION SECTION */
+.donation-section{
+  padding:80px 80px;
+  background:#f4f4f6;
+}
+
+.donation-section h1{
+  font-size:32px;
+  margin-bottom:20px;
+}
+
+.donation-subtext{
+  max-width:900px;
+  font-size:18px;
+  line-height:1.7;
+  color:#444;
+  margin-bottom:40px;
+}
+
+.donation-section h2{
+  font-size:22px;
+  margin:30px 0 20px;
+}
+
+/* INPUT FIELDS */
+.donor-form input{
+  width:60%;
+  display:block;
+  padding:14px;
+  margin-bottom:20px;
+  border-radius:10px;
+  border:1px solid #ddd;
+  box-shadow:0 3px 6px rgba(0,0,0,0.15);
+  font-size:15px;
+}
+
+/* AMOUNT BUTTONS */
+.amount-buttons{
+  display:flex;
+  gap:20px;
+  margin-bottom:20px;
+}
+
+.amount-buttons button{
+  padding:12px 22px;
+  border:none;
+  border-radius:10px;
+  background:#e9e9ec;
+  box-shadow:0 3px 6px rgba(0,0,0,0.15);
+  cursor:pointer;
+}
+
+/* BOTTOM AREA */
+.donation-bottom{
+  display:flex;
+  justify-content:space-between;
+  align-items:center;
+  margin-top:20px;
+}
+
+.donation-bottom select{
+  width:50%;
+  padding:14px;
+  border-radius:10px;
+  border:1px solid #ddd;
+  box-shadow:0 3px 6px rgba(0,0,0,0.15);
+}
+
+.donate-btn{
+  padding:14px 28px;
+  background:#1F3D8A;
+  color:#fff;
+  border:none;
+  border-radius:10px;
+  font-size:18px;
+  cursor:pointer;
+}
+
+.secure-text{
+  text-align:right;
+  margin-top:20px;
+  color:#666;
+}
+
+
+
+/* OUR MISSION */
+.mission{
+  max-width:900px;
+  margin:80px auto 60px;
+  text-align:center;
+  padding:0 40px;
+}
+
+.mission h2{
+  font-size:26px;
+  margin-bottom:20px;
+}
+
+.mission p{
+  font-size:18px;
+  line-height:1.7;
+  color:#444;
+}
+
+/* OUR CAUSES */
+.causes{
+  max-width:1200px;
+  margin:40px auto 80px;
+  padding:0 40px;
+  text-align:center;
+}
+
+.causes h2{
+  font-size:26px;
+  margin-bottom:40px;
+}
+
+.cause-grid{
+  display:grid;
+  grid-template-columns:repeat(4,1fr);
+  gap:25px;
+}
+
+.cause-card{
+  background:#fff;
+  border-radius:12px;
+  box-shadow:0 4px 10px rgba(0,0,0,0.12);
+  padding:15px;
+  text-align:left;
+}
+
+.cause-card img{
+  width:100%;
+  height:180px;
+  object-fit:cover;
+  border-radius:10px;
+  margin-bottom:15px;
+}
+
+.cause-card h3{
+  margin-bottom:10px;
+  font-size:18px;
+}
+
+.cause-card p{
+  font-size:14px;
+  color:#555;
+  line-height:1.6;
+}
+
+.cause-actions{
+  margin-top:40px;
+  display:flex;
+  justify-content:center;
+  gap:20px;
+}
+
+.secondary{
+  background:#f1f1f1;
+  color:#000;
+}
+
+/* IMPACT SECTION */
+.impact{
+  padding:80px 40px;
+  text-align:center;
+}
+
+.impact h2{
+  font-size:26px;
+  margin-bottom:40px;
+}
+
+.impact-cards{
+  display:flex;
+  justify-content:center;
+  gap:25px;
+}
+
+.impact-card{
+  background:#f4f4f4;
+  width:320px;
+  padding:25px;
+  border-radius:10px;
+  box-shadow:0 3px 6px rgba(0,0,0,0.15);
+  text-align:left;
+}
+
+.impact-card p{
+  font-size:18px;
+  margin-bottom:8px;
+}
+
+.impact-card h3{
+  font-size:26px;
+  font-weight:700;
+}
+
+/* TESTIMONIALS */
+.testimonials{
+  padding:80px 40px;
+  text-align:center;
+}
+
+.testimonials h2{
+  font-size:26px;
+  margin-bottom:40px;
+}
+
+.testimonial-grid{
+  display:grid;
+  grid-template-columns:repeat(3,1fr);
+  gap:30px;
+}
+
+.testimonial-card{
+  background:#fff;
+  padding:20px;
+  border-radius:12px;
+  box-shadow:0 4px 8px rgba(0,0,0,0.15);
+  text-align:left;
+}
+
+.user{
+  display:flex;
+  gap:12px;
+  margin-bottom:10px;
+}
+
+.user img{
+  width:42px;
+  height:42px;
+  border-radius:50%;
+}
+
+.user span{
+  display:block;
+  font-size:13px;
+  color:#666;
+}
+
+.stars{
+  margin:8px 0;
+}
+
+.actions{
+  margin-top:12px;
+  color:#555;
+}
+
+/* FOOTER */
+.footer{
+  background:#e2e5ea;
+  padding:40px 20px;
+  text-align:center;
+}
+
+.footer-links{
+  display:flex;
+  justify-content:center;
+  gap:80px;
+  margin-bottom:20px;
+  color:#5f6c86;
+}
+
+.social{
+  margin-bottom:15px;
+  color:#5f6c86;
+}
+
+.copy{
+  font-size:14px;
+  color:#5f6c86;
+}
+
+
+
+
+
+/* POPUP STYLE */
+.popup-overlay{
+  position:fixed;
+  top:0;
+  left:0;
+  width:100%;
+  height:100%;
+  background:rgba(0,0,0,0.6);
+  display:none; /* important */
+  justify-content:center;
+  align-items:center;
+  z-index:2000;
+}
+
+.popup-box{
+  background:#fff;
+  padding:40px;
+  border-radius:12px;
+  text-align:center;
+  width:350px;
+  box-shadow:0 8px 20px rgba(0,0,0,0.3);
+}
+
+.close-btn{
+  margin-top:20px;
+  padding:10px 20px;
+  border:none;
+  background:#1F3D8A;
+  color:#fff;
+  border-radius:6px;
+  cursor:pointer;
+}
+
+</style>
+</head>
+
+<body>
+
+<!-- NAVBAR -->
+<header class="navbar">
+  <div class="logo">
+    <div class="logo-icon">H</div>
+    HopeHands Foundation
+  </div>
+
+  <nav>
+    <a href="index.html">Home</a>
+    <a href="about.html">About Us</a>
+    <a href="causes.html">Causes</a>
+    <a href="donate.html">Donate</a>
+    <a href="contact.html">Contact</a>
+
+    <!-- ONLY THIS OPENS POPUP -->
+    <button class="btn" onclick="openPopup()">Donate Now</button>
+  </nav>
+</header>
+
+
+
+
+
+
+
+
+
+<!-- HERO SECTION -->
+<section class="hero">
+  <div class="hero-overlay"></div>
+
+  <div class="hero-content">
+    <h1>Together, We Can Change Lives</h1>
+    <p>
+      Your kindness today can bring hope, health, and happiness
+      to someone in need.
+    </p>
+
+    <div class="hero-buttons">
+      <button class="btn hero-donate" onclick="openPopup()">Donate Now</button>
+      <button class="btn hero-volunteer">Become a Volunteer</button>
+    </div>
+  </div>
+</section>
+
+
+
+
+
+
+<!-- OUR MISSION -->
+<section class="mission">
+  <h2>Our Mission</h2>
+  <p>
+    At HopeHands Foundation, our mission is to empower communities and transform
+    lives through compassionate action and sustainable solutions. We are
+    dedicated to providing essential resources, fostering education, and
+    promoting well-being for those facing adversity. Together, we strive to
+    build a brighter future, one hand at a time.
+  </p>
+</section>
+
+<!-- OUR CAUSES -->
+<section class="causes">
+  <h2>Our Causes</h2>
+
+  <div class="cause-grid">
+
+    <div class="cause-card">
+      <img src="Depth 7, Frame 1.jpg" alt="">
+      <h3>Education for Children</h3>
+      <p>
+        Providing quality education and resources to underprivileged children,
+        ensuring they have the opportunity to succeed.
+      </p>
+    </div>
+
+    <div class="cause-card">
+      <img src="Depth 7, Frame 3.jpg" alt="">
+      <h3>Medical Support</h3>
+      <p>
+        Offering medical assistance and healthcare support to those in need,
+        ensuring access to essential medical services.
+      </p>
+    </div>
+
+    <div class="cause-card">
+      <img src="Depth 7, Frame 2.jpg" alt="">
+      <h3>Food & Shelter</h3>
+      <p>
+        Providing food, shelter, and basic necessities to individuals and
+        families facing hardship and homelessness.
+      </p>
+    </div>
+
+    <div class="cause-card">
+      <img src="Depth 7, Frame 0.jpg" alt="">
+      <h3>Disaster Relief</h3>
+      <p>
+        Responding swiftly to natural disasters and providing immediate relief
+        and long-term support to affected communities.
+      </p>
+    </div>
+
+  </div>
+
+  <div class="cause-actions">
+    <button class="btn" onclick="openPopup()">Donate</button>
+    <button class="btn secondary">Learn More</button>
+  </div>
+</section>
+
+
+
+
+
+
+
+
+
+<!-- IMPACT SECTION -->
+<section class="impact">
+  <h2>Impact Section</h2>
+
+  <div class="impact-cards">
+    <div class="impact-card">
+      <p>Lives Helped</p>
+      <h3>10,000+</h3>
+    </div>
+
+    <div class="impact-card">
+      <p>Volunteers</p>
+      <h3>500+</h3>
+    </div>
+
+    <div class="impact-card">
+      <p>Projects Completed</p>
+      <h3>120+</h3>
+    </div>
+  </div>
+</section>
+
+<!-- TESTIMONIALS -->
+<section class="testimonials">
+  <h2>Stories / Testimonials</h2>
+
+  <div class="testimonial-grid">
+
+    <div class="testimonial-card">
+      <div class="user">
+        <img src="https://randomuser.me/api/portraits/women/44.jpg">
+        <div>
+          <strong>Sophia Carter</strong>
+          <span>2023-08-15</span>
+        </div>
+      </div>
+
+      <div class="stars">★★★★★</div>
+      <p>
+        "HopeHands Foundation has truly made a difference in my life.
+        Their support helped me get back on my feet during a difficult time."
+      </p>
+
+      <div class="actions">
+        👍 12 &nbsp;&nbsp; 👎 2
+      </div>
+    </div>
+
+    <div class="testimonial-card">
+      <div class="user">
+        <img src="https://randomuser.me/api/portraits/men/46.jpg">
+        <div>
+          <strong>Ethan Bennett</strong>
+          <span>2023-07-22</span>
+        </div>
+      </div>
+
+      <div class="stars">★★★★★</div>
+      <p>
+        "Volunteering with HopeHands has been an incredibly rewarding experience.
+        Seeing the impact we make is truly inspiring."
+      </p>
+
+      <div class="actions">
+        👍 15 &nbsp;&nbsp; 👎 1
+      </div>
+    </div>
+
+    <div class="testimonial-card">
+      <div class="user">
+        <img src="https://randomuser.me/api/portraits/women/65.jpg">
+        <div>
+          <strong>Olivia Hayes</strong>
+          <span>2023-06-10</span>
+        </div>
+      </div>
+
+      <div class="stars">★★★★★</div>
+      <p>
+        "The dedication and compassion of HopeHands Foundation are unmatched.
+        They are a beacon of hope for so many."
+      </p>
+
+      <div class="actions">
+        👍 10 &nbsp;&nbsp; 👎 3
+      </div>
+    </div>
+
+  </div>
+</section>
+
+<!-- DONATE POPUP -->
+<div id="donatePopup" class="popup-overlay">
+  <div class="popup-box">
+    <h2>Support Our Cause ❤️</h2>
+    <p>Your contribution makes a real difference.</p>
+    <button onclick="closePopup()" class="close-btn">Close</button>
+  </div>
+</div>
+
+<!-- FOOTER -->
+<footer class="footer">
+  <div class="footer-links">
+    <a>About Us</a>
+    <a>Our Programs</a>
+    <a>Volunteer</a>
+    <a>Donate</a>
+    <a>Contact</a>
+  </div>
+
+  <div class="social">
+    ⓕ ⓣ ⓘ ⓛ
+  </div>
+
+  <p class="copy">
+    © 2024 HopeHands Foundation. All rights reserved.
+  </p>
+</footer>
+
+
+
+
+
+<script>
+
+
+function openPopup(){
+  document.getElementById("donatePopup").style.display = "flex";
+}
+
+function closePopup(){
+  document.getElementById("donatePopup").style.display = "none";
+}
+
+
+
+</script>
+
+</body>
+</html>

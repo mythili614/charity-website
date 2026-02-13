@@ -1,0 +1,436 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>HopeHands Foundation</title>
+
+<!-- Inter Font -->
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+
+<style>
+*{
+  margin:0;
+  padding:0;
+  box-sizing:border-box;
+  font-family:'Inter',sans-serif;
+}
+
+:root{
+  --primary:#1F3D8A;
+}
+
+/* NAVBAR */
+.navbar{
+  display:flex;
+  justify-content:space-between;
+  align-items:center;
+  padding:15px 40px;
+  box-shadow:0 2px 8px rgba(0,0,0,0.1);
+}
+
+.logo{
+  display:flex;
+  align-items:center;
+  gap:10px;
+  font-weight:600;
+}
+
+.logo-icon{
+  width:36px;
+  height:36px;
+  background:var(--primary);
+  color:#fff;
+  display:flex;
+  align-items:center;
+  justify-content:center;
+  border-radius:6px;
+  font-weight:700;
+}
+
+.navbar nav a{
+  margin-right:20px;
+  text-decoration:none;
+  color:#333;
+  font-weight:500;
+}
+
+.btn{
+  background:var(--primary);
+  color:#fff;
+  border:none;
+  padding:10px 18px;
+  border-radius:6px;
+  cursor:pointer;
+}
+
+
+
+/* CAUSE DETAIL SECTION */
+.cause-detail{
+  padding:60px 40px;
+  background:#f4f4f6;
+}
+
+.cause-container{
+  max-width:1200px;
+  margin:0 auto;
+  background:#fff;
+  border-radius:12px;
+  padding:40px;
+  display:flex;
+  align-items:center;
+  gap:50px;
+  box-shadow:0 4px 10px rgba(0,0,0,0.12);
+}
+
+.cause-image img{
+  width:350px;
+  height:auto;
+}
+
+.cause-content{
+  flex:1;
+}
+
+.cause-content h3{
+  font-size:24px;
+  margin-bottom:20px;
+  font-weight:700;
+}
+
+.cause-content p{
+  font-size:16px;
+  line-height:1.8;
+  color:#555;
+  margin-bottom:15px;
+}
+
+.donate-cause-btn{
+  margin-top:15px;
+  padding:14px 28px;
+  font-size:16px;
+  background:#1F3D8A;
+  color:#fff;
+  border:none;
+  border-radius:8px;
+  cursor:pointer;
+}
+
+
+
+
+
+
+.cause-detail{
+  padding:60px 40px;
+  background:#f4f4f6;
+}
+
+.cause-container{
+  max-width:1200px;
+  margin:0 auto;
+  background:#fff;
+  border-radius:12px;
+  padding:40px;
+  display:flex;
+  align-items:center;
+  gap:50px;
+  box-shadow:0 4px 10px rgba(0,0,0,0.12);
+}
+
+.cause-image img{
+  width:350px;
+  height:auto;
+}
+
+.cause-content{
+  flex:1;
+}
+
+.cause-content h3{
+  font-size:24px;
+  margin-bottom:20px;
+  font-weight:700;
+}
+
+.cause-content p{
+  font-size:16px;
+  line-height:1.8;
+  color:#555;
+  margin-bottom:15px;
+}
+
+.donate-cause-btn{
+  margin-top:15px;
+  padding:14px 28px;
+  font-size:16px;
+  background:#1F3D8A;
+  color:#fff;
+  border:none;
+  border-radius:8px;
+  cursor:pointer;
+}
+
+
+
+
+
+
+.cause-detail{
+  padding:60px 40px;
+  background:#f4f4f6;
+}
+
+.cause-container{
+  max-width:1200px;
+  margin:0 auto 40px;
+  background:#fff;
+  border-radius:12px;
+  padding:40px;
+  display:flex;
+  align-items:center;
+  gap:50px;
+  box-shadow:0 4px 10px rgba(0,0,0,0.12);
+}
+
+.cause-image img{
+  width:400px;
+  border-radius:10px;
+}
+
+.cause-content{
+  flex:1;
+}
+
+.cause-content h3{
+  font-size:24px;
+  margin-bottom:20px;
+  font-weight:700;
+}
+
+.cause-content p{
+  font-size:16px;
+  line-height:1.8;
+  color:#555;
+  margin-bottom:15px;
+}
+
+.donate-cause-btn{
+  margin-top:20px;
+  padding:14px 28px;
+  font-size:16px;
+  background:#1F3D8A;
+  color:#fff;
+  border:none;
+  border-radius:8px;
+  cursor:pointer;
+}
+
+
+
+
+
+/* FOOTER */
+.footer{
+  background:#e2e5ea;
+  padding:40px 20px;
+  text-align:center;
+}
+
+.footer-links{
+  display:flex;
+  justify-content:center;
+  gap:80px;
+  margin-bottom:20px;
+  color:#5f6c86;
+}
+
+.social{
+  margin-bottom:15px;
+  color:#5f6c86;
+}
+
+.copy{
+  font-size:14px;
+  color:#5f6c86;
+}
+
+</style>
+</head>
+
+<body>
+
+<!-- NAVBAR -->
+<header class="navbar">
+  <div class="logo">
+    <div class="logo-icon">H</div>
+    HopeHands Foundation
+  </div>
+
+  <nav>
+    <a href="index.html">Home</a>
+    <a href="about.html">About Us</a>
+    <a href="causes.html">Causes</a>
+    <a href="donate.html">Donate</a>
+    <a href="contact.html">Contact</a>
+
+    <!-- ONLY THIS OPENS POPUP -->
+    <button class="btn" onclick="openPopup()">Donate Now</button>
+  </nav>
+</header>
+
+
+
+<!-- CAUSE DETAIL SECTION -->
+<section class="cause-detail">
+
+  <div class="cause-container">
+
+    <div class="cause-image">
+      <img src="Depth 6, Frame 7.jpg" alt="Healthcare Illustration">
+    </div>
+
+    <div class="cause-content">
+      <h3>Healthcare for Children</h3>
+
+      <p>
+        Many children lack access to basic healthcare, leading to preventable
+        diseases and suffering. We aim to bridge this gap by providing
+        comprehensive medical support.
+      </p>
+
+      <p>
+        Your donation will help provide essential medical care, including
+        surgeries, treatments, and rehabilitation, to children suffering
+        from critical illnesses.
+      </p>
+
+      <button class="btn donate-cause-btn">Donate for this cause</button>
+    </div>
+
+  </div>
+
+</section>
+
+
+
+<!-- EDUCATION CAUSE SECTION -->
+<section class="cause-detail">
+
+  <div class="cause-container">
+
+    <div class="cause-image">
+      <img src="Depth 6, Frame 8.jpg" alt="Education Illustration">
+    </div>
+
+    <div class="cause-content">
+      <h3>Education for All</h3>
+
+      <p>
+        Education is a fundamental right, yet many children are deprived of it due
+        to poverty. We strive to provide quality education and resources to these children.
+      </p>
+
+      <p>
+        Your support will fund educational programs, school supplies, and mentorship
+        opportunities for underprivileged children, helping them achieve their full potential.
+      </p>
+
+      <button class="btn donate-cause-btn">Donate for this cause</button>
+    </div>
+
+  </div>
+
+</section>
+
+
+
+
+<!-- POVERTY RELIEF SECTION -->
+<section class="cause-detail">
+
+  <div class="cause-container">
+
+    <div class="cause-image">
+      <img src="Depth 6, Frame 9.jpg" alt="Poverty Relief">
+    </div>
+
+    <div class="cause-content">
+      <h3>Poverty Relief</h3>
+
+      <p>
+        Poverty affects millions, leading to hunger, homelessness, and lack of
+        basic necessities. We work to alleviate poverty by providing essential
+        resources and support.
+      </p>
+
+      <p>
+        Your contribution will help us provide nutritious meals, clean water,
+        and safe shelter to families struggling with poverty, ensuring their
+        basic needs are met.
+      </p>
+
+      <button class="btn donate-cause-btn">Donate for this cause</button>
+    </div>
+
+  </div>
+
+</section>
+
+
+
+
+<!-- ENVIRONMENTAL SUSTAINABILITY SECTION -->
+<section class="cause-detail">
+
+  <div class="cause-container">
+
+    <div class="cause-image">
+      <img src="Depth 6, Frame 10.jpg" alt="Environment">
+    </div>
+
+    <div class="cause-content">
+      <h3>Environmental Sustainability</h3>
+
+      <p>
+        Protecting our planet is crucial for future generations. We focus on
+        environmental conservation and sustainability to ensure a healthy
+        world for all.
+      </p>
+
+      <p>
+        Your donation will support our efforts to protect the environment,
+        promote sustainable practices, and raise awareness about climate change.
+      </p>
+
+      <button class="btn donate-cause-btn">Donate for this cause</button>
+    </div>
+
+  </div>
+
+</section>
+
+
+
+<!-- FOOTER -->
+<footer class="footer">
+  <div class="footer-links">
+    <a>About Us</a>
+    <a>Our Programs</a>
+    <a>Volunteer</a>
+    <a>Donate</a>
+    <a>Contact</a>
+  </div>
+
+  <div class="social">
+    ⓕ ⓣ ⓘ ⓛ
+  </div>
+
+  <p class="copy">
+    © 2024 HopeHands Foundation. All rights reserved.
+  </p>
+</footer>
+</body>
+</html>
